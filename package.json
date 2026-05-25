@@ -1,0 +1,51 @@
+{
+  "name": "@provedit/verifier",
+  "version": "0.1.0",
+  "description": "Independent verifier for the Provedit chain protocol. Apache-2.0.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "bin": {
+    "provedit-verify": "dist/cli.js"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist", "README.md", "LICENSE"],
+  "keywords": [
+    "provedit",
+    "audit",
+    "verifier",
+    "merkle",
+    "tamper-evident",
+    "agentic",
+    "compliance"
+  ],
+  "homepage": "https://provedit.ai/verifier",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/provedit/verifier.git"
+  },
+  "bugs": {
+    "url": "https://github.com/provedit/verifier/issues",
+    "email": "hello@provedit.ai"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "dev": "tsx src/cli.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/cli.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "canonicalize": "^2.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}
+
